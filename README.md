@@ -345,6 +345,7 @@
 | [storyboardhero](https://storyboardhero.ai/) | StoryboardHero.ai generates professional storyboards from scripts using AI. |
 | [Goenhance ai](https://thedrive.ai//?ref=zazacattack) | GoEnhance.ai specializes in AI-powered video-to-anime conversion, transforming videos into high-quality animations. It also offers text/image to video generation, face swap technology, and character animation in one platform. |
 | [guidde](https://www.guidde.com/?ref=owe1nwf) | Guidde is an AI tool that creates video documentation quickly and easily. Capture workflows, generate step-by-step guides, and share them effortlessly. No design skills needed. Install the Chrome extension to get started. |
+| [LobbyClip](https://www.lobbyclip.com/) | Browser-based AI tool that turns two photos into short Hotel Lobby-style duo videos; free photo-layout preview and paid MP4 generation with a limited trial. |
 
 
 ## Web & UX Design
